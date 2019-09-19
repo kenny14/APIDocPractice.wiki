@@ -119,11 +119,7 @@ Content-Type: application/json; charset=utf-8
     {
       "code": "00",
       "message": "텍스트 감지에 성공했습니다.",
-      "textAnnotations": [
-        {
-
-        }
-      ]
+      "text": {{text}}
     }
 }
 ```
