@@ -13,7 +13,7 @@
 ### 요청
 
 ```
-POST /user
+POST /user/signup
 ```
 With the following parameters:
 
@@ -41,7 +41,7 @@ Content-Type: application/json; charset=utf-8
 ### 요청
 
 ```
-GET /users
+GET /user/signin
 ```
 With the following parameters:
 
