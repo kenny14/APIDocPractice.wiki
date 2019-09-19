@@ -62,3 +62,28 @@ Content-Type: application/json; charset=utf-8
   "token" : {{token}}
 }
 ```
+### 1.3. 로그인 토큰
+사용자 토큰 인증
+
+### 요청
+
+```
+GET /user/signin/:token
+```
+With the following parameters:
+
+| Parameter       | Type     | Required?  | Description                                     |
+| -------------   |----------|------------|-------------------------------------------------|
+| `token`     | string   | required   | 토큰 |
+### 응답
+If successful response:
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "code": "00",
+  "message": "로그인이 성공했습니다.",
+}
+```
