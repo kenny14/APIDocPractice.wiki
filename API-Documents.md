@@ -41,8 +41,14 @@ Content-Type: application/json; charset=utf-8
 ### 요청
 
 ```
-GET /users/:email
+GET /users
 ```
+With the following parameters:
+
+| Parameter       | Type     | Required?  | Description                                     |
+| -------------   |----------|------------|-------------------------------------------------|
+| `email`     | string   | required   | 이메일 |
+| `password`         | string   | required   | 비밀번호 |
 ### 응답
 If successful, you will receive back an access token response:
 
