@@ -15,7 +15,6 @@
 ```
 POST /user
 ```
-### 응답
 | Parameter       | Type     | Required?  | Description                                     |
 | -------------   |----------|------------|-------------------------------------------------|
 | `client_id`     | string   | required   | The clientId we will supply you that identifies your integration. |
@@ -23,6 +22,8 @@ POST /user
 | `state`         | string   | required   | Arbitrary text of your choosing, which we will repeat back to you to help you prevent request forgery. |
 | `response_type` | string   | required   | The field currently has only one valid value, and should be `code`.  |
 | `redirect_uri`  | string   | required   | The URL where we will send the user after they have completed the login dialog. This must exactly match one of the callback URLs you provided when creating your app. This field should be URL encoded. |
+
+### 응답
 
 ### 1.2. 로그인
 사용자 인증
