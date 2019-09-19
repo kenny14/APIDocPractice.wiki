@@ -58,7 +58,7 @@ Content-Type: application/json; charset=utf-8
 
 {
   "code": "00",
-  "message": "회원가입이 성공했습니다.",
+  "message": "로그인이 성공했습니다.",
   "token" : {{token}}
 }
 ```
