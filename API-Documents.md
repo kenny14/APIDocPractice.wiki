@@ -15,6 +15,8 @@
 ```
 POST /user
 ```
+With the following parameters:
+
 | Parameter       | Type     | Required?  | Description                                     |
 | -------------   |----------|------------|-------------------------------------------------|
 | `client_id`     | string   | required   | The clientId we will supply you that identifies your integration. |
