@@ -19,11 +19,9 @@ With the following parameters:
 
 | Parameter       | Type     | Required?  | Description                                     |
 | -------------   |----------|------------|-------------------------------------------------|
-| `client_id`     | string   | required   | The clientId we will supply you that identifies your integration. |
-| `scope`         | string   | required   | The access that your integration is requesting, comma separated. Currently, there are three valid scope values, which are listed below. Most integrations should request `basicProfile` and `publishPost` |
-| `state`         | string   | required   | Arbitrary text of your choosing, which we will repeat back to you to help you prevent request forgery. |
-| `response_type` | string   | required   | The field currently has only one valid value, and should be `code`.  |
-| `redirect_uri`  | string   | required   | The URL where we will send the user after they have completed the login dialog. This must exactly match one of the callback URLs you provided when creating your app. This field should be URL encoded. |
+| `email`     | string   | required   | 이메일 |
+| `password`         | string   | required   | 비밀번호 |
+| `token`         | string   | required   | 토큰 |
 
 ### 응답
 
