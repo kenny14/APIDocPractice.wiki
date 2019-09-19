@@ -24,7 +24,7 @@ With the following parameters:
 | `token`         | string   | required   | 토큰 |
 
 ### 응답
-If successful, you will receive back an access token response:
+If successful response:
 
 ```
 HTTP/1.1 201 OK
@@ -41,9 +41,18 @@ Content-Type: application/json; charset=utf-8
 ### 요청
 
 ```
-GET /users/:id
+GET /users/:email
 ```
-
 ### 응답
+If successful, you will receive back an access token response:
 
+```
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
 
+{
+  "code": "00",
+  "message": "회원가입이 성공했습니다.",
+  "token" : {{token}}
+}
+```
