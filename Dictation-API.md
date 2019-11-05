@@ -42,12 +42,12 @@ Content-Type: application/json; charset=utf-8
 }
 ```
 ### 1.2. 로그인
-사용자 인증
+관리자 인증
 
 ### 요청
 
 ```
-GET /user/signin
+GET /api/auth/login
 ```
 With the following parameters:
 
@@ -55,6 +55,7 @@ With the following parameters:
 | -------------   |----------|------------|-------------------------------------------------|
 | `email`     | string   | required   | 이메일 |
 | `password`         | string   | required   | 비밀번호 |
+
 ### 응답
 If successful, you will receive back an access token response:
 
