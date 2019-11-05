@@ -24,11 +24,11 @@ example:
 ```
 {
 	"_id": "5dc0d7e30c3870403d74183b",
-	"email": "haesun14@gmail",
+	"email": "test@gmail.com",
 	"password": "test",
-	"name": "허경환",
-	"phone": "010-7164-9947",
-	"group": "토브학원",
+	"name": "테스터",
+	"phone": "010-9999-9999",
+	"group": "테스트학원",
 	"level": 90,
 	"createAt": "2019-11-04T15:00:00.000Z"
 }
