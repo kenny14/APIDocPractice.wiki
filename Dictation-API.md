@@ -24,7 +24,10 @@ With the following parameters:
 | -------------   |----------|------------|-------------------------------------------------|
 | `email`     | string   | required   | 이메일 |
 | `password`         | string   | required   | 비밀번호 |
-| `token`         | string   | required   | 토큰 |
+| `name`         | string   | required   | 이름 |
+| `phone`         | string   | required   | 폰번호 |
+| `group`         | string   | required   | 소속 |
+| `level`         | string   | required   | 권한(Super:90, Admin:60, None:0) |
 
 ### 응답
 If successful response:
@@ -35,7 +38,7 @@ Content-Type: application/json; charset=utf-8
 
 {
   "code": "00",
-  "message": "회원가입이 성공했습니다."
+  "message": "관리자 생성에 성공했습니다."
 }
 ```
 ### 1.2. 로그인
