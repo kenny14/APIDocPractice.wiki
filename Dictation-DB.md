@@ -17,7 +17,7 @@
 | `phone`         | String   | 관리자 폰번호 |
 | `group`         | String   | 관리자 소속 |
 | `level`         | Int32   | 관리자 권한 (Super:90, Admin:60, None:0) |
-| `createAt`         | String   | 생성시간 |
+| `createAt`         | Date   | 생성시간 |
 
 example:
 
@@ -34,6 +34,25 @@ example:
 }
 ```
 ## 2. 관리자 세션
+### Session
+
+| Name       | Type     | Description                                     |
+| -------------   |----------|-------------------------------------------------|
+| `_id`     | ObjectId   | 고유번호 |
+| `admin`         | ObjectId   | 관리자 고유번호 |
+| `token`         | String   | 토큰 |
+| `createAt`         | Date   | 생성시간 |
+
+example:
+
+```
+{
+	"_id": "5dc0e1520c3870403d741841",
+	"admin": "5dc0e15c0c3870403d741842",
+	"token": "A5",
+	"createdAt": "2019-11-04T15:00:00.000Z"
+}
+```
 
 ## 3. 카테고리
 ### Category
@@ -43,7 +62,7 @@ example:
 | `_id`     | ObjectId   | 고유번호 |
 | `name`         | String   | 카테고리명 |
 | `admin`         | ObjectId   | 등록 관리자 |
-| `createAt`         | String   | 생성시간 |
+| `createAt`         | Date   | 생성시간 |
 
 example:
 
