@@ -106,10 +106,10 @@ Content-Type: application/json; charset=utf-8
 
 ## 3. 카테고리
 
-### 만들기
+### 3.1. 만들기
 
 ```
-POST /api/category
+POST /api/categorys
 ```
 
 Header:
@@ -134,5 +134,25 @@ Content-Type: application/json; charset=utf-8
 {
   "code": "00",
   "message": "카테고리 만들기에 성공했습니다."
+}
+```
+
+### 3.2. 카테고리 목록
+
+```
+GET /api/categorys
+```
+
+### 응답
+If successful response:
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "code": "00",
+  "message": "카테고리 조회에 성공했습니다.",
+  "categorys": []
 }
 ```
