@@ -156,3 +156,56 @@ Content-Type: application/json; charset=utf-8
   "categorys": []
 }
 ```
+
+## 4. 문제
+
+### 4.1. 만들기
+
+```
+POST /api/category/:categoryId/questions
+```
+
+Header:
+```
+x-access-token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1OThkZGI2MzIyYWMxMDExZTA3MDJjYjAiLCJ1c2VybmFtZSI6InRlc3QxIiwibmFtZSI6InRlc3QxIiwiZW1haWwiOiIiLCJpYXQiOjE1MDQ3MzI2NzcsImV4cCI6MTUwNDgxOTA3N30.4eG2zGpSeY2XezKB4Djf6usy7DdygIybR1VKUBj-ScE
+```
+
+With the following parameters:
+
+| Parameter       | Type     | Required?  | Description                                     |
+| -------------   |----------|------------|-------------------------------------------------|
+| `adminId`     | string   | required   | 관리자 고유번호 |
+| `name`         | string   | required   | 문제 명 |
+
+### 응답
+If successful response:
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "code": "00",
+  "message": "문제 만들기에 성공했습니다."
+}
+```
+
+### 4.2. 문제 목록
+
+```
+GET /api/category/:categoryId/questions
+```
+
+### 응답
+If successful response:
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "code": "00",
+  "message": "문제 목록 조회에 성공했습니다.",
+  "questions": []
+}
+```
