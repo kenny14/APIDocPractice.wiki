@@ -62,6 +62,7 @@ example:
 | `_id`     | ObjectId   | 고유번호 |
 | `name`         | String   | 카테고리 |
 | `admin`         | ObjectId   | 등록관리자 고유번호 |
+| `questions`         | Array   | 문제 목록 |
 | `createAt`         | Date   | 생성시간 |
 
 example:
@@ -71,6 +72,7 @@ example:
 	"_id": "5dc0dd010c3870403d74183e",
 	"name": "시를 즐겨요",
 	"admin": "5dc0d7e30c3870403d74183b",
+        "questions": []
 	"createAt": "2019-11-04T15:00:00.000Z"
 }
 ```
@@ -82,7 +84,6 @@ example:
 | -------------   |----------|-------------------------------------------------|
 | `_id`     | ObjectId   | 고유번호 |
 | `name`         | String   | 문제 |
-| `category`         | ObjectId   | 카테고리 고유번호 |
 | `admin`         | ObjectId   | 등록관리자 고유번호 |
 | `createAt`         | Date   | 생성시간 |
 
@@ -92,7 +93,6 @@ example:
 {
 	"_id": "5dc0e4860c3870403d741843",
 	"name": "연탄재 함부로 차지 마라",
-	"category": "5dc0dd010c3870403d74183e",
 	"admin": "5dc0d7e30c3870403d74183b",
 	"createAt": "2019-11-04T15:00:00.000Z"
 }
