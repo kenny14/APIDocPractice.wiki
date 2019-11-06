@@ -167,7 +167,31 @@ Content-Type: application/json; charset=utf-8
 }
 ```
 
-### 3.3. 카테고리 목록
+### 3.3. 삭제
+
+```
+DELETE /api/categorys/:categoryId
+```
+
+Header:
+```
+x-access-token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1OThkZGI2MzIyYWMxMDExZTA3MDJjYjAiLCJ1c2VybmFtZSI6InRlc3QxIiwibmFtZSI6InRlc3QxIiwiZW1haWwiOiIiLCJpYXQiOjE1MDQ3MzI2NzcsImV4cCI6MTUwNDgxOTA3N30.4eG2zGpSeY2XezKB4Djf6usy7DdygIybR1VKUBj-ScE
+```
+
+### 응답
+If successful response:
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "code": "00",
+  "message": "카테고리 삭제에 성공했습니다."
+}
+```
+
+### 3.4. 카테고리 목록
 
 ```
 GET /api/categorys
