@@ -41,7 +41,6 @@ example:
 | `_id`     | ObjectId   | 고유번호 |
 | `name`         | String   | 카테고리 |
 | `adminId`         | ObjectId   | 등록관리자 고유번호 |
-| `questions`         | Array   | 문제 목록 |
 | `createAt`         | Date   | 생성시간 |
 
 example:
