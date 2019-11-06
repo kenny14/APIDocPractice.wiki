@@ -106,7 +106,7 @@ Content-Type: application/json; charset=utf-8
 
 ## 3. 카테고리
 
-### 3.1. 만들기
+### 3.1. 카테고리 만들기
 
 ```
 POST /api/categorys
@@ -136,7 +136,7 @@ Content-Type: application/json; charset=utf-8
   "message": "카테고리 만들기에 성공했습니다."
 }
 ```
-### 3.2. 수정
+### 3.2. 카테고리 수정
 
 ```
 PUT /api/categorys/:categoryId
@@ -167,7 +167,7 @@ Content-Type: application/json; charset=utf-8
 }
 ```
 
-### 3.3. 삭제
+### 3.3. 카테고리 삭제
 
 ```
 DELETE /api/categorys/:categoryId
@@ -213,7 +213,7 @@ Content-Type: application/json; charset=utf-8
 
 ## 4. 문제
 
-### 4.1. 만들기
+### 4.1. 문제 만들기
 
 ```
 POST /api/category/:categoryId/questions
@@ -244,7 +244,7 @@ Content-Type: application/json; charset=utf-8
 }
 ```
 
-### 4.2. 수정
+### 4.2. 문제 수정
 
 ```
 PUT /api/category/:categoryId/questions/:questionId
@@ -275,7 +275,7 @@ Content-Type: application/json; charset=utf-8
 }
 ```
 
-### 4.3. 삭제
+### 4.3. 문제 삭제
 
 ```
 DELETE /api/categorys/:categoryId/questions/:questionId
