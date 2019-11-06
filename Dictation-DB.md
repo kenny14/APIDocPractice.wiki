@@ -2,7 +2,7 @@
 
 - [관리자](#1-관리자)
 - [카테고리](#2-카테고리)
-  - [문제](#21-문제)
+- [문제](#3-문제)
 
 ## 1. 관리자
 ### Admin
@@ -40,7 +40,7 @@ example:
 | -------------   |----------|-------------------------------------------------|
 | `_id`     | ObjectId   | 고유번호 |
 | `name`         | String   | 카테고리 |
-| `admin`         | ObjectId   | 등록관리자 고유번호 |
+| `adminId`         | ObjectId   | 등록관리자 고유번호 |
 | `questions`         | Array   | 문제 목록 |
 | `createAt`         | Date   | 생성시간 |
 
@@ -50,25 +50,20 @@ example:
 {
 	"_id": "5dc0dd010c3870403d74183e",
 	"name": "시를 즐겨요",
-	"admin": "5dc0dd960c3870403d741840",
-	"questions": [{
-		"_id": "5dc25bc22926fd0bffe3b9e2",
-		"name": "연탄재 함부로 차지 마라",
-		"admin": "5dc25bdd2926fd0bffe3b9e3",
-		"createAt": "2019-11-05T15:00:00.000Z"
-	}],
+	"adminId": "5dc0dd960c3870403d741840",
 	"createAt": "2019-11-04T15:00:00.000Z"
 }
 ```
 
-### 2.1. 문제
+## 3. 문제
 ### Question
 
 | Name       | Type     | Description                                     |
 | -------------   |----------|-------------------------------------------------|
 | `_id`     | ObjectId   | 고유번호 |
 | `name`         | String   | 문제 |
-| `admin`         | ObjectId   | 등록관리자 고유번호 |
+| `adminId`         | ObjectId   | 등록관리자 고유번호 |
+| `categoryId`         | ObjectId   | 카테고리 고유번호 |
 | `createAt`         | Date   | 생성시간 |
 
 example:
@@ -77,7 +72,8 @@ example:
 {
 	"_id": "5dc0e4860c3870403d741843",
 	"name": "연탄재 함부로 차지 마라",
-	"admin": "5dc0d7e30c3870403d74183b",
+	"adminId": "5dc0d7e30c3870403d74183b",
+        "categoryId": "5dc0dd010c3870403d74183e",
 	"createAt": "2019-11-04T15:00:00.000Z"
 }
 ```
