@@ -50,8 +50,13 @@ example:
 {
 	"_id": "5dc0dd010c3870403d74183e",
 	"name": "시를 즐겨요",
-	"admin": "5dc0d7e30c3870403d74183b",
-        "questions": []
+	"admin": "5dc0dd960c3870403d741840",
+	"questions": [{
+		"_id": "5dc25bc22926fd0bffe3b9e2",
+		"name": "연탄재 함부로 차지 마라",
+		"admin": "5dc25bdd2926fd0bffe3b9e3",
+		"createAt": "2019-11-05T15:00:00.000Z"
+	}],
 	"createAt": "2019-11-04T15:00:00.000Z"
 }
 ```
