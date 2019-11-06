@@ -103,3 +103,34 @@ Content-Type: application/json; charset=utf-8
     }
 }
 ```
+
+## 3. 카테고리
+
+### 요청
+
+```
+POST /api/category
+```
+With the following parameters:
+
+| Parameter       | Type     | Required?  | Description                                     |
+| -------------   |----------|------------|-------------------------------------------------|
+| `email`     | string   | required   | 이메일 |
+| `password`         | string   | required   | 비밀번호 |
+| `name`         | string   | required   | 이름 |
+| `phone`         | string   | required   | 폰번호 |
+| `group`         | string   | required   | 소속 |
+| `level`         | string   | required   | 권한(Super:90, Admin:60, None:0) |
+
+### 응답
+If successful response:
+
+```
+HTTP/1.1 201 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "code": "00",
+  "message": "관리자 생성에 성공했습니다."
+}
+```
